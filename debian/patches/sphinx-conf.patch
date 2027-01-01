@@ -1,0 +1,17 @@
+Description: Remove intersphinx mappings from sphinx conf
+ This config tries to download some .inv files, which it can do without.
+Author: Ananthu C V <weepingclown@disroot.org>
+Forwarded: not-needed
+Last-Update: 2023-12-12
+--- a/docs/conf.py
++++ b/docs/conf.py
+@@ -31,9 +31,4 @@
+     "navigation_depth": 2,
+ }
+ 
+-intersphinx_mapping = {
+-    "python": ("https://docs.python.org/3", None),
+-    "prompt_toolkit": ("https://python-prompt-toolkit.readthedocs.io/en/3.0.36/", None),
+-}
+-
+ autodoc_member_order = "alphabetical"
